@@ -14,8 +14,8 @@ const siteUrl="https://prozapev.com";
 
 export const metadata:Metadata={
  metadataBase:new URL(siteUrl),
- title:{default:"24/7 Emergency EV Charging Orlando | ProZap",template:"%s | ProZap"},
- description:"Need emergency EV charging in Orlando? Call ProZap’s 24/7 dispatch line for mobile DC fast charging and compatible 12-volt roadside assistance. Technician availability, access, compatibility, ETA and pricing are confirmed for each request.",
+ title:{default:"Mobile EV Charging Orlando | 24/7 Emergency Dispatch | ProZap",template:"%s | ProZap"},
+ description:"ProZap brings mobile EV charging to homes, workplaces and roadside stops in Greater Orlando. Call 24/7 for emergency help or schedule a fleet visit.",
  applicationName:"ProZap Mobile EV Charging",
  category:"automotive",
  keywords:["emergency EV charging Orlando","emergency EV charging near me","mobile EV charging Orlando","roadside EV charging","Tesla roadside charging Orlando","dead electric car battery help","electric car roadside assistance","12V EV jump start Orlando","mobile DC fast charging","Central Florida EV charging"],

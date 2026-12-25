@@ -7,7 +7,7 @@ export const metadata:Metadata={
  title:"Mobile EV Charging Service Areas | Orlando & Central Florida",
  description:"Explore ProZap mobile EV charging service areas across Greater Orlando, Windermere, Celebration, Lake Mary and Heathrow. Emergency dispatch confirms access, ETA and availability.",
  alternates:{canonical:"/mobile-ev-charging-orlando"},
- openGraph:{title:"ProZap Mobile EV Charging Service Areas",description:"Explore Orlando, Windermere and Celebration, plus Lake Mary and Heathrow. Emergency service availability is confirmed by dispatch.",url:"/mobile-ev-charging-orlando"}
+ twitter:{card:"summary_large_image",title:"ProZap Mobile EV Charging Service Areas",description:"Explore Orlando, Windermere and Celebration, plus Lake Mary and Heathrow. Emergency service availability is confirmed by dispatch.",images:["/prozap-fleet-banner.png"]},openGraph:{siteName:"ProZap Mobile EV Charging",type:"website",images:["/prozap-fleet-banner.png"],title:"ProZap Mobile EV Charging Service Areas",description:"Explore Orlando, Windermere and Celebration, plus Lake Mary and Heathrow. Emergency service availability is confirmed by dispatch.",url:"/mobile-ev-charging-orlando"}
 };
 
 const coreCities=["Orlando","Winter Park","Maitland","Altamonte Springs","Ocoee","Winter Garden","Windermere","Lake Nona"];

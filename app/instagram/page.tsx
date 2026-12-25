@@ -2,7 +2,7 @@ import type {Metadata} from "next";
 import ServiceAreaDropdown from "../components/ServiceAreaDropdown";
 import {ArrowLeft,Camera,Phone,Zap} from "lucide-react";
 
-export const metadata:Metadata={title:"ProZap Mobile EV Charging Photos & Updates",description:"See recent ProZap mobile EV charging calls, equipment and roadside service updates from Orlando and across Central Florida.",alternates:{canonical:"/instagram"},openGraph:{title:"ProZap Mobile EV Charging Updates",description:"Recent roadside EV charging work from Orlando and Central Florida.",url:"/instagram"}};
+export const metadata:Metadata={title:"ProZap Mobile EV Charging Photos & Updates",description:"See recent ProZap mobile EV charging calls, equipment and roadside service updates from Orlando and across Central Florida.",alternates:{canonical:"/instagram"},twitter:{card:"summary_large_image",title:"ProZap Mobile EV Charging Updates",description:"Recent roadside EV charging work from Orlando and Central Florida.",images:["/prozap-fleet-banner.png"]},openGraph:{siteName:"ProZap Mobile EV Charging",type:"website",images:["/prozap-fleet-banner.png"],title:"ProZap Mobile EV Charging Updates",description:"Recent roadside EV charging work from Orlando and Central Florida.",url:"/instagram"}};
 
 export default function InstagramPage(){return <main className="updatesPage">
  <header className="innerHeader"><a className="brand" href="/"><img width={1859} height={546} src="/prozap-logo-transparent.webp" alt="ProZap Mobile EV Charging"/></a><nav><ServiceAreaDropdown/><a href="/pricing">Pricing</a><a href="/faq">FAQ</a><a href="/instagram">Updates</a><a href="/#request">Request help</a></nav><a className="call" href="tel:+14076862539"><Phone/>Call now</a></header>

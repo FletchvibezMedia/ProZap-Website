@@ -7,7 +7,9 @@ export const metadata:Metadata={
   title:"Expansion | ProZap Mobile EV Charging",
   description:"ProZap is building a mobile-first EV charging network beyond Central Florida, with Providence, Rhode Island and Boston, Massachusetts planned as coming-soon markets.",
   alternates:{canonical:"/expansion"},
-  openGraph:{
+  twitter:{card:"summary_large_image",
+    title:"ProZap Expansion | Mobile EV Charging",
+    description:"Built in Central Florida. Designed to move farther. Providence, RI and Boston, MA are planned coming-soon markets.",images:["/prozap-fleet-banner.png"]},openGraph:{siteName:"ProZap Mobile EV Charging",type:"website",images:["/prozap-fleet-banner.png"],
     title:"ProZap Expansion | Mobile EV Charging",
     description:"Built in Central Florida. Designed to move farther. Providence, RI and Boston, MA are planned coming-soon markets.",
     url:"https://prozapev.com/expansion"

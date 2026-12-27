@@ -1,3 +1,4 @@
+import SiteMetrics from "./components/SiteMetrics";
 import type {Metadata} from "next";
 import "@fontsource/inter/400.css";
 import "@fontsource/inter/500.css";
@@ -37,4 +38,4 @@ const schema={
  ]
 };
 
-export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema)}}/></body></html>}
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}<SiteMetrics/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema)}}/></body></html>}

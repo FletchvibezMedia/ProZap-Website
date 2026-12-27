@@ -48,3 +48,12 @@
 .rate-footer img{width:165px;height:50px}
 @media(max-width:850px){.rate-nav{height:66px}.rate-hero{padding-top:48px;padding-bottom:48px}.rate-section{padding-top:48px;padding-bottom:48px}.membership{padding-top:40px;padding-bottom:40px}}
 @media(max-width:560px){.rate-nav{height:62px}.rate-logo img{width:136px;height:46px}.rate-hero{padding:40px 18px 42px}.rate-hero h1{font-size:clamp(2.45rem,10.6vw,3.15rem);margin:14px 0}.rate-base,.rate-section,.membership{padding-left:18px;padding-right:18px}.rate-base{padding-top:22px;padding-bottom:22px}.rate-section{padding-top:40px;padding-bottom:40px}.mile-grid article{min-height:145px}.membership{padding-top:34px;padding-bottom:34px}.rate-final{padding:48px 18px}}
+
+@media(max-width:520px){
+ body .rate-page header.rate-nav{padding-inline:10px!important;gap:6px!important;box-sizing:border-box}
+ body .rate-page header.rate-nav .rate-logo{min-width:0;flex:1}
+ body .rate-page header.rate-nav .rate-logo img{width:100%!important;max-width:155px!important;min-width:0!important;object-fit:contain}
+ body .rate-page header.rate-nav>div{gap:6px!important;flex-shrink:0}
+ body .rate-page header.rate-nav .rate-call{padding-inline:8px!important;min-width:0!important}
+ body .rate-page header.rate-nav .serviceAreaDropdown>div{left:auto!important;right:-72px!important;transform:none!important}
+}

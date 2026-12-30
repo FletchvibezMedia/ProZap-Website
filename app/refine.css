@@ -30,3 +30,9 @@ body main :is(.growth-grid article,.reputationCard,.serviceFeature,.pzAreas nav 
 body main :is(.growth-grid article,.reputationCard,.serviceFeature,.pzAreas nav a,.social-links a,.button,.rate-button):hover{translate:0 -3px;border-color:#cbff3360!important;box-shadow:0 14px 32px #0004,inset 0 1px #ffffff21}
 .pzViewer>button:hover img{filter:brightness(1.17)}
 }
+body main #service.serviceOverview article.serviceFeature>.pzViewer,
+body main #service.serviceOverview article.serviceFeature>.coverageVisual{
+ flex:0 0 auto!important;width:calc(100% - 20px)!important;margin:10px 10px 0!important;
+ height:clamp(200px,22vw,350px)!important;min-height:0!important;max-height:none!important;
+}
+#service .pzViewer>button:nth-child(2) img{object-fit:contain!important}

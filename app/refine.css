@@ -36,3 +36,11 @@ body main #service.serviceOverview article.serviceFeature>.coverageVisual{
  height:clamp(200px,22vw,350px)!important;min-height:0!important;max-height:none!important;
 }
 #service .pzViewer>button:nth-child(2) img{object-fit:contain!important}
+
+@media(max-width:800px){
+ body main #request input:not([type=checkbox]),body main #service-check select{
+  font-size:16px!important;min-height:48px!important;min-width:0;max-width:100%;text-overflow:ellipsis;
+ }
+ body main #request input{scroll-margin-block:100px}
+ body main #request{scroll-margin-top:86px}
+}

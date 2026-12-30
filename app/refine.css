@@ -1,0 +1,32 @@
+#service .pzViewer,#service .coverageVisual{
+ height:clamp(200px,22vw,350px)!important;min-height:0!important;max-height:none!important;
+ border-radius:20px!important;overflow:hidden;position:relative;background:#081013;
+}
+#service .pzViewer{display:grid;grid-template-columns:32% 1fr;gap:5px;padding:0!important}
+#service .pzViewer>button{position:relative;min-width:0;overflow:hidden;padding:0;background:linear-gradient(140deg,#223130,#070d0f);border:0;cursor:zoom-in}
+#service .pzViewer>button img,#service .coverageVisual img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important}
+#service .pzViewer>button:nth-child(2) img{object-fit:cover!important;object-position:65% center!important}
+#service .pzViewer>button span{position:absolute;bottom:10px;left:8px;display:flex;gap:6px;align-items:center;background:#071112dd;color:white;border:1px solid #ffffff33;font-size:12px;padding:8px;border-radius:24px}
+#service .pzViewer svg{color:#ceff29}
+#service .pzViewer dialog{margin:auto;padding:12px;width:min(92vw,1000px);max-height:92dvh;border-radius:22px;border:1px solid #ffffff30;background:#081112;color:white}
+.pzViewer dialog::backdrop{background:#010708ec;backdrop-filter:blur(9px)}
+#service .pzViewer dialog img{position:static!important;width:100%!important;height:65dvh!important;object-fit:contain!important}
+.pzViewer dialog div{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.pzViewer dialog button{min-height:44px;background:#223133;border:0;border-radius:30px;color:white;padding:0 14px;cursor:pointer}
+.pzViewer dialog button[aria-pressed=true]{color:#071004;background:#ceff29}
+.pzViewer dialog>button{position:absolute;right:12px;top:12px;z-index:2}
+@media(max-width:600px){#service .pzViewer>button:first-child span{font-size:0;gap:0}}
+
+.pzAreas{margin:clamp(24px,5vw,64px) auto;width:min(90%,1320px);background:radial-gradient(ellipse at top right,#263621,transparent 65%),linear-gradient(135deg,#112126,#080e11);border:1px solid #ffffff20;border-radius:28px;padding:clamp(20px,4vw,50px);display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.pzAreas p{color:#cfdbda;line-height:1.6;margin-top:12px}
+.pzAreas h2{font-size:clamp(26px,3vw,44px);line-height:1.1;letter-spacing:-.04em;margin-top:10px}
+.pzAreas nav{display:grid;gap:8px}
+.pzAreas nav a{display:flex;align-items:center;justify-content:space-between;padding:15px 18px;border:1px solid #ffffff20;border-radius:16px;background:#ffffff08;color:white;font-weight:600}
+.pzAreas svg{color:#ceff29;width:18px}
+@media(max-width:760px){.pzAreas{grid-template-columns:1fr}}
+body main :is(a,button,summary,input,select,textarea):focus-visible{outline:3px solid #ceff29!important;outline-offset:-3px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+body main :is(.growth-grid article,.reputationCard,.serviceFeature,.pzAreas nav a,.social-links a,.button,.rate-button,.pzViewer>button img){transition:translate .28s ease,box-shadow .28s ease,border-color .28s ease,filter .35s ease}
+body main :is(.growth-grid article,.reputationCard,.serviceFeature,.pzAreas nav a,.social-links a,.button,.rate-button):hover{translate:0 -3px;border-color:#cbff3360!important;box-shadow:0 14px 32px #0004,inset 0 1px #ffffff21}
+.pzViewer>button:hover img{filter:brightness(1.17)}
+}

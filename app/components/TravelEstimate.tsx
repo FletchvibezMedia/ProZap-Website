@@ -6,7 +6,7 @@ export default function TravelEstimate(){
  const extra=Math.max(0,miles-30)*2;
  return <section id="estimate" className="rate-section" style={{scrollMarginTop:90}}>
   <div className="rate-heading"><span>Orlando mobile EV charging</span><h2>What will the van trip cost?</h2>
-  <p>Use driving miles from 4378 L B McLeod Rd, Orlando. This estimates the charging van call only, not a 12V jump-start.</p></div>
+  <p>Use driving miles from our dispatch base on L B McLeod Road in Orlando. Dispatch confirms exact mileage. This estimates the charging van call only, not a 12V jump-start.</p></div>
   <div style={{maxWidth:740,margin:"auto",background:"linear-gradient(125deg,#172522,#0b1213)",border:"1px solid #384b40",borderRadius:22,padding:"clamp(18px,4vw,36px)",lineHeight:1.55}}>
    <label htmlFor="trip">Driving distance · <strong style={{color:"#ceff29"}}>{miles}{miles===51?"+":""} miles</strong></label>
    <input id="trip" type="range" min="0" max="51" value={miles} aria-valuetext={miles===51?"Over 50 miles":miles+" miles"} onChange={e=>setMiles(Number(e.target.value))} style={{display:"block",width:"100%",height:44,accentColor:"#ceff29"}}/>

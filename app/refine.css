@@ -44,3 +44,30 @@ body main #service.serviceOverview article.serviceFeature>.coverageVisual{
  body main #request input{scroll-margin-block:100px}
  body main #request{scroll-margin-top:86px}
 }
+
+body .pzNew{max-width:1240px;width:92%;margin:auto;padding:16px 0 60px;color:#f5f8f7}
+.pzNew header,.pzNew footer,.pzLinks,.pzLanguage{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pzNew header img{width:clamp(120px,24vw,200px);height:auto}
+.pzNew header,.pzNew footer{padding:14px 0;background:none}
+.pzNew section,.pzNew article,body main .pzRange{padding:clamp(20px,3vw,44px);background:radial-gradient(ellipse at right top,#27381d,transparent 62%),linear-gradient(145deg,#101e22,#070d0f);border:1px solid #bfed9533;border-radius:26px;margin:16px 0}
+.pzNew section h1,.pzNew section h2,.pzRange h2{font-size:clamp(30px,4.6vw,60px)!important;letter-spacing:-.045em!important;line-height:1.09!important;max-width:23ch;margin:14px 0;text-wrap:balance}
+.pzNew article h2,.pzRange h2,.pzNew section h2{font-size:clamp(23px,2.3vw,34px)!important}
+.pzNew p,.pzRange p{font-size:16px;line-height:1.6;color:#ccdadb;max-width:68ch;margin:14px 0}
+.pzNew small,.pzNew a,.pzRange small,.pzRange a,.pzLanguage a,.pzRead{color:#ceff29!important;font-weight:600}
+.pzLinks,.pzLanguage{justify-content:flex-start}
+.pzLinks a,.pzLanguage a,.pzRead{border:1px solid #ffffff30;background:#0a1417;padding:12px 16px;border-radius:16px;min-height:46px;display:inline-flex;align-items:center;font-size:15px}
+.pzLinks a:first-child{background:#ceff29;color:#071000!important}
+.pzLanguage{margin:0 auto 12px;width:92%;max-width:1280px;gap:7px}
+.pzLanguage a{font-size:14px;padding:10px 12px}
+.pzTiles,body main .pzRange{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}
+.pzNew article{margin:0;padding:24px}
+body main .pzRange{margin:24px auto;width:90%;max-width:1220px;align-items:center;scroll-margin-top:94px}
+.pzRange strong{display:block;font-size:clamp(38px,6vw,74px);color:#ceff29;letter-spacing:-.05em}
+.pzRange label{display:block;margin-top:14px;font-weight:600}
+.pzRange select,.pzRange input{display:block;width:100%;min-height:46px;accent-color:#ceff29;color:white;background:#0a1418;font-size:16px;border:1px solid #ffffff33;border-radius:14px;padding:8px;margin-top:6px}
+.pzRange>div:last-child{padding:20px;background:#03090880;border-radius:20px}
+body main .hero .heroCopy h1 em{background:linear-gradient(110deg,#ecffad,#caff22 48%,#a3e918);background-clip:text;-webkit-background-clip:text;color:transparent!important}
+body main .hero .priceBubble{background:linear-gradient(145deg,#213024f7,#060d0fee 75%)!important;box-shadow:inset 0 1px #ffffff35,0 14px 45px #0006!important}
+body main .hero .button.primary{background:linear-gradient(120deg,#e4ff94,#caff22 70%)!important;box-shadow:0 8px 32px #bfff1429!important}
+@media(forced-colors:active){body main .hero .heroCopy h1 em{color:CanvasText!important}}
+@media(max-width:520px){.pzLinks a{width:100%;justify-content:center}.pzNew section{padding:20px}.pzRange>div:last-child{padding:14px}}

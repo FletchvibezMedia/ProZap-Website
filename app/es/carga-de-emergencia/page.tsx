@@ -1,0 +1,14 @@
+import type {Metadata} from "next";
+const title="Carga de emergencia para autos eléctricos en Orlando";
+const description="¿Te quedaste sin batería? ProZap lleva carga rápida a tu ubicación en Orlando y Florida Central. Línea de despacho las 24 horas. Consulta precios y cobertura.";
+export const metadata:Metadata={title,description,alternates:{canonical:"/es/carga-de-emergencia",languages:{"en":"https://prozapev.com/emergency-ev-charging","es":"https://prozapev.com/es/carga-de-emergencia","x-default":"https://prozapev.com/emergency-ev-charging"}},openGraph:{title,description,url:"/es/carga-de-emergencia",locale:"es_US",images:["/prozap-fleet-banner.webp"]},twitter:{card:"summary_large_image",title,description,images:["/prozap-fleet-banner.webp"]}};
+export default function Spanish(){return <main lang="es" className="pzNew">
+<header><a href="/"><img src="/prozap-logo-transparent.webp" alt="ProZap"/></a><a href="/emergency-ev-charging" lang="en" hrefLang="en">English</a></header>
+<section><small>Orlando · Despacho 24/7</small><h1>¿Tu auto eléctrico se quedó sin carga?</h1>
+<p>Vamos hasta donde está tu vehículo con un cargador rápido de corriente continua. Atendemos a conductores de Tesla y otros vehículos compatibles en Orlando y Florida Central.</p>
+<div className="pzLinks"><a href="tel:+14076862539">Llamar al 407-686-2539</a><a href="/#request">Solicitar ayuda en inglés</a></div>
+<p>Si hay peligro inmediato, llama al 911. El formulario prepara un mensaje que debes enviar. La solicitud no confirma el servicio.</p></section>
+<div className="pzTiles"><article><h2>¿Cuánto cuesta?</h2><p>La salida cuesta $139 e incluye las primeras 30 millas de desplazamiento de la unidad. De la milla 31 a la 50 se suman $2 por milla. Para distancias mayores, consulta con despacho.</p><p>La carga se cobra aparte, con un mínimo de $50 a $75 por sesión. Pueden aplicarse impuestos y recargos. <a href="/pricing">Ver tarifas en inglés</a></p></article>
+<article><h2>¿El auto no enciende?</h2><p>Si la pantalla no responde, podría ser la batería auxiliar de 12 voltios. El servicio de arranque para sistemas compatibles cuesta $99 y no recarga la batería de tracción.</p></article>
+<article><h2>Qué decir al llamar</h2><p>Indica tu ubicación, marca, modelo, año y porcentaje de batería. Si estás en un estacionamiento, incluye el piso, la fila y la altura máxima de entrada.</p><p>Despacho confirma el acceso, la compatibilidad, la disponibilidad y el tiempo estimado de llegada. No hay un punto de carga abierto al público.</p></article></div>
+<footer><a href="/mobile-ev-charging-orlando">Mapa de cobertura</a><a href="/prozap.vcf" download>Guardar contacto</a><a href="tel:+14076862539">Llamar a ProZap</a></footer></main>}
